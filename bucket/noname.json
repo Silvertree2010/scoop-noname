@@ -1,16 +1,16 @@
 {
-    "version": "0.2.31",
+    "version": "0.2.32",
     "description": "A calm, beautiful terminal front end for Claude Code",
     "homepage": "https://github.com/Silvertree2010/noname",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Silvertree2010/noname/releases/download/v0.2.31/noname-x86_64-pc-windows-msvc.zip",
-            "hash": "b0e1206b19ff332a35634d7959a6c3635ccdee103bb6ec10aeeb9a05976b480f"
+            "url": "https://github.com/Silvertree2010/noname/releases/download/v0.2.32/noname-x86_64-pc-windows-msvc.zip",
+            "hash": "08578ae4ad3b31fffcb4235b5ef9faee532b82d97f1c6d961b814ece3f43a573"
         },
         "arm64": {
-            "url": "https://github.com/Silvertree2010/noname/releases/download/v0.2.31/noname-aarch64-pc-windows-msvc.zip",
-            "hash": "4892b7b1671c9783caef14f8076039ec2a5c2eb3ea98f83b1f484a7fa789c5eb"
+            "url": "https://github.com/Silvertree2010/noname/releases/download/v0.2.32/noname-aarch64-pc-windows-msvc.zip",
+            "hash": "02d990ec99d0764cd4caee74c4f75f1a354cacc5cfd870f360a90256c45d6f67"
         }
     },
     "bin": "noname.exe",
