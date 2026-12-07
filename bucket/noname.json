@@ -1,16 +1,16 @@
 {
-    "version": "0.2.43",
+    "version": "0.3.0",
     "description": "A calm, beautiful terminal front end for Claude Code",
     "homepage": "https://github.com/noname-tools/noname",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/noname-tools/noname/releases/download/v0.2.43/noname-x86_64-pc-windows-msvc.zip",
-            "hash": "05fc6abaae3772b58afe4fd24df87ed6f95f29b38ca57d588a600ae838cedd6b"
+            "url": "https://github.com/noname-tools/noname/releases/download/v0.3.0/noname-x86_64-pc-windows-msvc.zip",
+            "hash": "f152f457c34c9b2be599597bcefcd4c0c359d5778f71580164c8582eaee95fec"
         },
         "arm64": {
-            "url": "https://github.com/noname-tools/noname/releases/download/v0.2.43/noname-aarch64-pc-windows-msvc.zip",
-            "hash": "d71a9f8f356d4e390b25874f74e75e5ca57ee085b59ae63a1aac879e7327aa0b"
+            "url": "https://github.com/noname-tools/noname/releases/download/v0.3.0/noname-aarch64-pc-windows-msvc.zip",
+            "hash": "a62b1fa4d8f36104fffd9cf565d1e0c6630991be1d5b6e2e73b2cb204cf3be6e"
         }
     },
     "bin": "noname.exe",
